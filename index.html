@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AFIT Christian Chapel - Where Faith and Academy Meet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="shortcut icon" href="./Assets/logo.jpg" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div class="container">
+        <div class="logo">
+          <img
+            src="./Assets/logo.jpg"
+            alt="AFIT Christian Chapel logo"
+            class="logo-image"
+          />
+          <div class="logo-text">
+            <h1>AFIT Christian Chapel</h1>
+            <p>Promoting the Unity of the Saints</p>
+          </div>
+        </div>
+        <nav class="nav" id="mainNav">
+          <a href="#home">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#quick-info">Info</a>
+          <a href="#sermons">Sermons</a>
+          <a href="#events">Events</a>
+          <a href="#" class="btn btn-secondary pop-btn"
+            ><i class="fas fa-user-plus"></i> Join Us</a
+          >
+        </nav>
+        <div class="nav-actions">
+          <a href="#" class="btn btn-secondary unpop-btn"
+            ><i class="fas fa-user-plus"></i> Join Us</a
+          >
+          <button class="mobile-menu-btn" id="menuBtn">
+            <i class="fas fa-bars" id="open-btn"></i>
+            <i class="fas fa-times" id="close-btn" style="display: none"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Service Popup -->
+    <div class="service-popup" id="service-popup">
+      <div class="popup-bg close-popupbtn"></div>
+      <div class="thepopup">
+        <h1>Service Times</h1>
+        <ul>
+          <li>Workers prayer - 7:30 an</li>
+          <li>Sunday School - 8:00am</li>
+          <li>Sunday service - 9:00am</li>
+          <li>Discipleship Class - 6:00pm on Sundays</li>
+          <li>Padre hour - 12:00pm on Fridays</li>
+          <li>Tuesday Prayer meeting - 6:00pm</li>
+          <li>Workers meeting - Thursdays 5pm</li>
+        </ul>
+        <div class="btn-container">
+          <button class="btn btn-primary close-popupbtn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flyer Popup -->
+    <div class="service-popup" id="flyer-popup">
+      <div class="popup-bg close-popupbtn"></div>
+      <div
+        class="thepopup flyer"
+        style="overflow-y: auto; display: flex; align-items: center"
+      >
+        <!-- popup content -->
+        <img src="./Assets/flyerimg.png" style="width: 300px" />
+        <p style="margin-top: 10px; text-align: justify">
+          No man ever wishes to remain at one spot for ever. Every one is always
+          in a constant race to move from one level to another as it ought to
+          be. From the elementary classes to college, higher education on
+          campus, career development and better job opportunities, settlement,
+          good marriage, good home joy, peace, health, long life etc. which are
+          all good. <br />
+          All these shows how people make an effort to attain new levels of
+          growth in life. Many have sought these things through different ways
+          possible. But I must tell you that the way of salvation in Christ
+          remains the only true, genuine and lasting way which gives you a
+          fulfilled quality life here on earth in God and a hope and assurance
+          of a better life after death. Jesus remains the only way. Why not
+          allow Him to show you the way and lead you. He is waiting for you.
+          <br />
+          You can say these prayers to invite Him into your life: " Lord Jesus,
+          I give you my life. I open my heart to you , please come into my space
+          and make it your place. I believe you died for me and resurrected.
+          Forgive me of my sins and make me a new man. Lord Jesus I trust you to
+          lead me henceforth and help me to follow you, in Jesus Name. Amen.<br />
+
+          Congratulations if you made the prayers, you are now a new person.
+          <br />
+
+          🌺 ⚽ Fellowship With Us at AFIT Christian Chapel<br />
+          Chaplain: Rev. Dr. Tyem F. Ezekiel (+2348025256467)<br />
+          Head Steward: Bro. David Ezeani (+2349133859512)
+        </p>
+        <!-- content end  -->
+        <div class="btn-container">
+          <button class="btn btn-primary close-popupbtn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== HERO SECTION WITH BACKGROUND CAROUSEL ===== -->
+    <section class="hero" id="home">
+      <!-- Background Carousel -->
+      <div class="hero-carousel">
+        <div class="carousel-bg active"></div>
+        <div class="carousel-bg"></div>
+        <div class="carousel-bg"></div>
+        <div class="carousel-bg"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1>Welcome to AFIT Christian Chapel</h1>
+          <p>
+            A vibrant community where faith meets purpose, and students grow
+            together in Christ
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary openpopupbtn"
+              ><i class="fas fa-clock"></i> Service Times</a
+            >
+            <a href="#quick-info" class="btn btn-secondary"
+              ><i class="fas fa-info-circle"></i> New Here?</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Background Carousel Indicators -->
+      <div class="bg-indicators"></div>
+    </section>
+
+    <!-- ===== FEATURED EVENT SECTION ===== -->
+    <section class="featured-event" id="featured">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Sports Week 2025</h2>
+          <p>Join us for a week of fellowship, fun, and spiritual growth</p>
+        </div>
+        <div class="event-card fade-in">
+          <h3>AFIT Christian Chapel Kaduna Sports Week</h3>
+          <p>
+            Welcome to AFIT Christian Chapel Kaduna Sports Week! This is a time
+            to be refreshed in the Spirit, to grow in the knowledge of God, and
+            to fellowship in a fun, active way. Let's enjoy this special week
+            together in the presence of the Lord.
+          </p>
+          <a href="https://www.bit.ly/4nuzTPq" class="btn btn-primary"
+            ><i class="fas fa-running"></i> Sports Week Registration</a
+          >
+
+          <div class="event-stats">
+            <div class="stat">
+              <span class="stat-number counter" id="day-num"></span>
+              <span class="stat-label">Day(s) left</span>
+            </div>
+            <div class="stat">
+              <span
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><span class="stat-number counter" id="activity-num">15</span
+                ><span class="stat-number">+</span></span
+              >
+
+              <span class="stat-label">Activities</span>
+            </div>
+            <div class="stat">
+              <span
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><span class="stat-number counter" id="particpant-num"
+                  >200</span
+                >
+                <span class="stat-number">+</span></span
+              >
+
+              <span class="stat-label">Participants</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUICK INFO CARDS ===== -->
+    <section class="quick-info" id="quick-info">
+      <div class="container">
+        <div class="info-cards">
+          <div class="info-card fade-in">
+            <div class="card-icon">
+              <i class="fas fa-church"></i>
+            </div>
+            <h3>Service Times</h3>
+            <p>Join us for worship and fellowship</p>
+            <ul
+              style="text-align: left; list-style: none; margin-bottom: 1.5rem"
+            >
+              <li style="margin-bottom: 0.5rem">
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Sundays: 10:00 AM
+              </li>
+              <li style="margin-bottom: 0.5rem">
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Wednesdays: 6:00 PM
+              </li>
+              <li>
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Fridays: 5:30 PM
+              </li>
+            </ul>
+            <a class="btn btn-secondary openpopupbtn">Full Schedule</a>
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="card-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Community</h3>
+            <p>Connect with fellow students and grow together</p>
+            <ul
+              style="text-align: left; list-style: none; margin-bottom: 1.5rem"
+            >
+              <li style="margin-bottom: 0.5rem">
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Small Groups
+              </li>
+              <li style="margin-bottom: 0.5rem">
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Bible Studies
+              </li>
+              <li>
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Mentorship Programs
+              </li>
+            </ul>
+            <a
+              href="https://chat.whatsapp.com/IaWbgWOgNYC9tPibW1CtAT"
+              class="btn btn-secondary"
+              >Get Connected</a
+            >
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="card-icon">
+              <i class="fas fa-hands-helping"></i>
+            </div>
+            <h3>New to AFIT?</h3>
+            <p>Find your place in our welcoming community</p>
+            <ul
+              style="text-align: left; list-style: none; margin-bottom: 1.5rem"
+            >
+              <li style="margin-bottom: 0.5rem">
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Welcome Package
+              </li>
+              <li style="margin-bottom: 0.5rem">
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Campus Tour
+              </li>
+              <li>
+                <i
+                  class="fas fa-check"
+                  style="color: var(--secondary-blue); margin-right: 0.5rem"
+                ></i>
+                Student Resources
+              </li>
+            </ul>
+            <a href="#about" class="btn btn-primary f_openpopupbtn"
+              >Learn More</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERMON SERIES SECTION ===== -->
+    <section class="series" id="sermons">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Current Sermon Series</h2>
+          <p>Explore our latest teachings and spiritual insights</p>
+        </div>
+        <div class="series-grid">
+          <div class="series-card fade-in">
+            <div class="series-image">Faith in Transition</div>
+            <div class="series-content">
+              <h3>Navigating Change</h3>
+              <div class="series-meta">
+                <span><i class="far fa-calendar"></i> Started: Sep 1</span>
+                <span><i class="far fa-clock"></i> 4 parts</span>
+              </div>
+              <p class="series-description">
+                Learning to trust God through life's transitions and changes as
+                students.
+              </p>
+              <a
+                href="https://open.spotify.com/episode/5BY9fkCLL8kXlCzSSW8hBW"
+                class="btn btn-primary"
+                style="width: 100%; justify-content: center"
+                >Listen Now</a
+              >
+            </div>
+          </div>
+
+          <div class="series-card fade-in">
+            <div class="series-image">Rooted</div>
+            <div class="series-content">
+              <h3>Building Spiritual Foundation</h3>
+              <div class="series-meta">
+                <span><i class="far fa-calendar"></i> Starting: Oct 15</span>
+                <span><i class="far fa-clock"></i> 6 parts</span>
+              </div>
+              <p class="series-description">
+                Establishing a strong foundation for your faith during academic
+                years.
+              </p>
+              <a
+                class="btn btn-secondary"
+                style="width: 100%; justify-content: center"
+                >Coming Soon</a
+              >
+            </div>
+          </div>
+
+          <div class="series-card fade-in">
+            <div class="series-image">Community</div>
+            <div class="series-content">
+              <h3>Life Together</h3>
+              <div class="series-meta">
+                <span><i class="far fa-calendar"></i> Recent</span>
+                <span><i class="far fa-clock"></i> 5 parts</span>
+              </div>
+              <p class="series-description">
+                The importance of Christian community in the university setting.
+              </p>
+              <a
+                href="https://open.spotify.com/episode/5BY9fkCLL8kXlCzSSW8hBW"
+                class="btn btn-primary"
+                style="width: 100%; justify-content: center"
+                >Listen Now</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== IMAGE CAROUSEL SECTION ===== -->
+    <section id="events">
+      <div class="section-header fade-in visible">
+        <h2>Church Life &amp; Events</h2>
+        <p>Capturing moments of faith, fellowship, and community</p>
+      </div>
+
+      <div class="carousel-container" style="display: none">
+        <div class="carousel-wrapper">
+          <div class="carousel-slide active">
+            <img src="./Assets/img4.jpg?height=500&width=900" />
+            <div class="slide-content">
+              <h2>Sunday Service</h2>
+              <p>
+                Join us every Sunday at 10:00 AM for powerful worship and
+                teaching
+              </p>
+              <a class="btn btn-carousel openpopupbtn" href="#"
+                >Service Times</a
+              >
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img
+              src="./Assets/img5.jpg?height=500&width=900"
+              alt="Beach Paradise"
+            />
+            <div class="slide-content">
+              <h2>Community Outreach</h2>
+              <p>Serving our community through love and action</p>
+              <a class="btn btn-carousel" href="#">Get Involved</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img
+              src="./Assets/img6.jpg?height=500&width=900"
+              alt="City Skyline"
+            />
+            <div class="slide-content">
+              <h2>Lorem, ipsum.</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam,
+                odio!
+              </p>
+              <a class="btn btn-carousel" href="#">Button</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img
+              src="./Assets/img7.jpg?height=500&width=900"
+              alt="Forest Waterfall"
+            />
+            <div class="slide-content">
+              <h2>Lorem, ipsum.</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Commodi, quas!
+              </p>
+              <a class="btn btn-carousel" href="#">Button</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img
+              src="./Assets/img5.jpg?height=500&width=900"
+              alt="Beach Paradise"
+            />
+            <div class="slide-content">
+              <h2>Community Outreach</h2>
+              <p>Serving our community through love and action</p>
+              <a class="btn btn-carousel" href="#">Get Involved</a>
+            </div>
+          </div>
+
+          <button class="carousel-button prev-button" onclick="changeSlide(-1)">
+            ❮
+          </button>
+          <button class="carousel-button next-button" onclick="changeSlide(1)">
+            ❯
+          </button>
+
+          <div class="carousel-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flyer">
+        <div class="flyer-carousel-container">
+          <div class="flyer-carousel-wrapper">
+            <div class="flyer-carousel-slide active">
+              <img src="./Assets/f_img1.jpg" alt="Flyer 1" />
+            </div>
+
+            <div class="flyer-carousel-slide">
+              <img src="./Assets/f_img2.jpg" alt="Flyer 2" />
+            </div>
+
+            <div class="flyer-carousel-slide">
+              <img src="./Assets/f_img3.jpg" alt="Flyer 3" />
+            </div>
+
+            <div class="flyer-carousel-slide">
+              <img src="./Assets/f_img4.jpg" alt="Flyer 4" />
+            </div>
+
+            <div class="flyer-carousel-slide">
+              <img src="./Assets/f_img5.jpg" alt="Flyer 5" />
+            </div>
+
+            <button
+              class="flyer-carousel-button flyer-prev-button"
+              onclick="changeFlyerSlide(-1)"
+            >
+              ❮
+            </button>
+            <button
+              class="flyer-carousel-button flyer-next-button"
+              onclick="changeFlyerSlide(1)"
+            >
+              ❯
+            </button>
+
+            <div class="flyer-carousel-dots">
+              <span
+                class="flyer-dot active"
+                onclick="currentFlyerSlide(1)"
+              ></span>
+              <span class="flyer-dot" onclick="currentFlyerSlide(2)"></span>
+              <span class="flyer-dot" onclick="currentFlyerSlide(3)"></span>
+              <span class="flyer-dot" onclick="currentFlyerSlide(4)"></span>
+              <span class="flyer-dot" onclick="currentFlyerSlide(5)"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>AFIT Christian Chapel</h3>
+            <p style="color: #fff; margin-bottom: 1.5rem">
+              Where Faith and Academy Meet in Kaduna, Nigeria.
+            </p>
+            <div style="display: flex; gap: 1rem">
+              <a
+                href="https://web.facebook.com/61576620212969/posts/122107317050887340/?mibextid=rS40aB7S9Ucbxw6v&_rdc=1&_rdr#"
+                style="color: #cbd5e1; font-size: 1.2rem"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/afit_christian_chapel"
+                style="color: #cbd5e1; font-size: 1.2rem"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/@AFITChristianChapel"
+                style="color: #cbd5e1; font-size: 1.2rem"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#featured">Featured</a></li>
+              <li><a href="#quick-info">Info</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#sermons">Sermons</a></li>
+              <li><a href="#events">Events</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Ministries</h3>
+            <ul class="footer-links">
+              <li><a href="#">Student Fellowship</a></li>
+              <li><a href="#">Small Groups</a></li>
+              <li><a href="#">Worship Team</a></li>
+              <li><a href="#">Outreach</a></li>
+              <li><a href="#">Prayer Ministry</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul class="footer-links">
+              <li>
+                <i
+                  class="fas fa-map-marker-alt"
+                  style="margin-right: 0.5rem"
+                ></i>
+                AFIT Campus, Kaduna
+              </li>
+              <li>
+                <i class="fas fa-clock" style="margin-right: 0.5rem"></i>
+                Sundays 10:00 AM
+              </li>
+              <li>
+                <i class="fas fa-envelope" style="margin-right: 0.5rem"></i>
+                chapel@afit.edu.ng
+              </li>
+              <li>
+                <i class="fas fa-phone" style="margin-right: 0.5rem"></i>
+                +2348025256467
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 AFIT Christian Chapel Kaduna. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
